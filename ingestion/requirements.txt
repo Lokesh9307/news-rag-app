@@ -1,0 +1,5 @@
+feedparser
+newsplease
+uuid
+requests
+beautifulsoup4
