@@ -7,4 +7,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # Default command: run ingestion script
-CMD ["python", "scripts/pdf_ingest.py"]
+CMD ["python", "ingest.py"]
